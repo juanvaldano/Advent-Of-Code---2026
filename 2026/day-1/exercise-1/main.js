@@ -1,4 +1,4 @@
-import { ids } from "./input.js";
+import { ids } from "../input.js";
 
 const REQUIRED_AMOUNT_OF_IDS = 3;
 
