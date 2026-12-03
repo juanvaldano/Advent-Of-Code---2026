@@ -4,7 +4,7 @@ const revisitedInput = "r" + input;
 
 const waypoints = "roygbv";
 
-const getIndexDiff = (first, second) => {
+export const getIndexDiff = (first, second) => {
   const a = waypoints.indexOf(first);
   const b = waypoints.indexOf(second);
 
